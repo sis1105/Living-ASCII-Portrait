@@ -1,126 +1,154 @@
 
 # ✨ Living ASCII Portrait
 
-An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript. It transforms a portrait into a living digital artwork using ASCII characters, cinematic animations, and interactive visual effects.
+<p align="center">
+  <strong>Where Code Meets Art — Bringing Static Portraits to Life.</strong>
+</p>
 
-This project brings a static portrait to life with flowing hair, animated eyes, cursor interactions, and a cinematic zoom effect.
+<p align="center">
+  An interactive, animated ASCII portrait experience built with HTML, CSS, JavaScript, and Canvas.
+</p>
 
-## 🌌 Features
+<p align="center">
+  <a href="https://sis1105.github.io/Living-ASCII-Portrait/">
+    🌐 Live Demo
+  </a>
+</p>
 
-- **ASCII Portrait Rendering** – Converts a portrait into an interactive ASCII character composition.
-- **Cinematic Reveal** – Characters gradually appear to reveal the complete portrait.
-- **Smooth Face Zoom** – A cinematic camera movement brings the face into focus.
-- **Animated Hair** – Flowing hair strands create a subtle sense of movement.
-- **Eye Animation** – Animated eyes with blinking and cursor-based gaze interactions.
-- **Mouse Interaction** – Cursor movement influences the portrait with displacement and ripple effects.
-- **Breathing Effect** – Subtle motion gives the portrait a living appearance.
-- **Glow and Shimmer** – Delicate visual effects add depth to the ASCII artwork.
-- **Responsive Design** – Canvas adjusts to different screen sizes.
+---
+
+## 🌌 Overview
+
+**Living ASCII Portrait** transforms a static portrait into a living digital artwork using ASCII characters, cinematic animations, and real-time interactions.
+
+The project reconstructs a portrait using text characters and brings it to life through subtle movements, animated facial features, flowing hair, and interactive visual effects.
+
+## ✨ Features
+
+- 🎨 ASCII Portrait Rendering
+- 🎬 Cinematic Portrait Reveal
+- 🔍 Smooth Face Zoom Animation
+- 💇 Animated Hair Effects
+- 👁️ Eye Blinking and Cursor Tracking
+- 🖱️ Interactive Mouse Effects
+- 🌬️ Subtle Breathing Animation
+- ✨ Glow and Shimmer Effects
+- 📱 Responsive Canvas Rendering
+
+## 🖼️ Preview
+
+<p align="center">
+  <a href="https://sis1105.github.io/Living-ASCII-Portrait/">
+    <img src="https://sis1105.github.io/Living-ASCII-Portrait/" alt="Living ASCII Portrait" width="85%">
+  </a>
+</p>
 
 ## 🛠️ Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- HTML Canvas API
-- Python (optional, for generating ASCII portrait data)
-- Pillow and NumPy (Python dependencies for portrait generation)
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure |
+| CSS3 | Styling and effects |
+| JavaScript | Animation and interactions |
+| Canvas API | ASCII rendering |
+| Python | Portrait data generation |
+| Pillow | Image processing |
+| NumPy | Numerical operations |
 
 ## 📁 Project Structure
 
 ```text
 Living-ASCII-Portrait/
 │
+├── .vscode/
+├── tools/
 ├── index.html
 ├── styles.css
 ├── portrait-data.js
 ├── wallpaper.js
-├── build_portrait_data.py
 └── README.md
 ```
 
-### File Description
-
-| File | Description |
-|---|---|
-| `index.html` | Main HTML structure and canvas element |
-| `styles.css` | Full-screen layout and styling |
-| `portrait-data.js` | Generated ASCII portrait data |
-| `wallpaper.js` | Animation engine, rendering, and interactions |
-| `build_portrait_data.py` | Python script for generating portrait data |
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
+## 🚀 Installation
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sis1105/Living-ASCII-Portrait.git
 ```
 
-### 2. Open the Project
-
-- Open Visual Studio Code.
-- Select **File → Open Folder**.
-- Choose the downloaded project folder.
-
-### 3. Install Live Server
-
-If you haven't already:
-
-- Open the Extensions section in VS Code.
-- Search for **Live Server**.
-- Install the extension.
-
-### 4. Run the Project
-
-- Open `index.html`.
-- Right-click inside the editor.
-- Select **Open with Live Server**.
-
-Your project will automatically open in your default browser.
-
-That's it! Your Living ASCII Portrait is ready to run. ✨
-
-## ⚙️ Regenerating the ASCII Portrait (Optional)
-
-The project includes a Python script that generates the portrait data used by the JavaScript animation.
-
-If you want to generate new portrait data, install the required dependencies:
+### 2. Navigate to the Folder
 
 ```bash
-python3 -m pip install Pillow numpy
+cd Living-ASCII-Portrait
 ```
 
-Before running the script, update the image and output paths inside `build_portrait_data.py` to match your system.
-
-Then run:
+### 3. Open in VS Code
 
 ```bash
-python3 build_portrait_data.py
+code .
 ```
 
-This generates the updated `portrait-data.js` file.
+### 4. Run Locally
 
-**Note:** Python is only required for regenerating portrait data. You don't need it to run the existing project through Live Server.
+Use the Live Server extension in Visual Studio Code.
 
-## 🎨 How It Works
+Open `index.html` and select **Open with Live Server**.
 
-1. A portrait is processed into a grid of ASCII characters.
-2. The generated data stores character positions, brightness, and portrait-region information.
-3. JavaScript renders the characters on an HTML Canvas.
-4. Animation effects control the portrait reveal, camera movement, hair motion, and eye interactions.
-5. Mouse movement adds another layer of interactivity.
+## ⚙️ Python Dependencies
 
-## 💡 Highlights
+If you want to regenerate portrait data, install:
 
-This project explores how code can transform a static image into an interactive digital experience.
+```bash
+pip install Pillow numpy
+```
 
-Instead of simply displaying an image, it uses ASCII characters, animation, and real-time interactions to create something that feels alive.
+Run the portrait generation script provided in the project:
 
-**Built with code, creativity, and a little bit of imagination.**
+```bash
+python build_portrait_data.py
+```
+
+## 🧠 How It Works
+
+1. **Image Processing:** Processes the source portrait.
+2. **ASCII Conversion:** Converts image information into text characters.
+3. **Canvas Rendering:** Draws ASCII characters using JavaScript.
+4. **Animation Engine:** Adds movement and cinematic effects.
+5. **Interaction:** Responds to user mouse movements.
+
+## 🎨 Creative Vision
+
+Living ASCII Portrait explores the intersection of programming, digital art, and interactive animation.
+
+Every character contributes to the portrait. Every movement adds personality.
+
+**Not just an image. Not just text. A living digital portrait.**
+
+## 🌐 Live Demo
+
+[Explore Living ASCII Portrait](https://sis1105.github.io/Living-ASCII-Portrait/)
+
+## 🤝 Contributing
+
+Contributions and creative ideas are welcome!
+
+1. Fork this repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
 
 ## 📜 License
 
-No license has been specified for this project yet.
+No license is currently specified. Please contact the repository owner for permission before redistributing or reusing the project.
+
+---
+
+<p align="center">
+  Made with ❤️ and JavaScript.
+</p>
+
+<p align="center">
+  ⭐ If you like this project, give it a star!
+</p>
